@@ -1,0 +1,7 @@
+overrides:
+  "@tailwindcss/node": "4.2.4"
+
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true

@@ -18,7 +18,13 @@
 # misc
 .DS_Store
 *.pem
+*.key
 *:Zone.Identifier
+
+# personal agent config (per person, never shared)
+.claude/settings.local.json
+CLAUDE.local.md
+.aider*
 
 # debug
 npm-debug.log*
